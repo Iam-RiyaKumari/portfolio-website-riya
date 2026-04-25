@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riya Kumari - Security Analyst Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">RK</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#awards" class="nav-link">Awards</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <a href="images/resume.pdf" download class="fixed-resume-btn" title="Download Resume">
+        <i class="fas fa-download"></i> Download Resume
+    </a>
+
+    <section id="home" class="home-section">
+        <div class="home-container">
+            <div class="profile-container" data-aos="fade-in">
+                <img src="images/profile.jpeg" alt="Riya Kumari" class="profile-img">
+            </div>
+            <div class="contact-icons" data-aos="fade-up" data-aos-delay="200">
+                <a href="mailto:riyakumari.rk219@gmail.com" class="icon-link"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/Iam-RiyaKumari" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/riya-kumari-08242b192/" target="_blank" class="icon-link"><i class="fab fa-linkedin"></i></a>
+                <a href="images/resume.pdf" download class="icon-link"><i class="fas fa-download"></i></a>
+            </div>
+            <h1 class="name" data-aos="fade-up" data-aos-delay="400">Riya Kumari</h1>
+            <h2 class="title" data-aos="fade-up" data-aos-delay="600"><span class="typing"></span></h2>
+            <p class="intro" data-aos="fade-up" data-aos-delay="800">As a Security Analyst at EY GDS, I specialize in safeguarding data and ensuring compliance in an era where privacy and technology intersect. With a strong foundation in Python, Machine Learning, Artificial Intelligence, Data Privacy, and GDPR, I bring both technical expertise and a forward-looking mindset to every project I take on.<br><br>My journey has been driven by curiosity and a passion for solving complex problems. Whether it's building AI-driven solutions, strengthening data protection frameworks, or exploring innovative applications of machine learning, I thrive at the intersection of security and emerging technologies.<br><br>Looking ahead, my goal is to evolve into an AI expert, leveraging my skills to design intelligent systems that not only protect but also empower organizations to innovate responsibly.<br><br>I believe in collaboration, knowledge-sharing, and continuous growth. If you're working on projects that push boundaries in AI, data privacy, or security—or if you simply want to exchange ideas—let's connect and explore how we can create impact together.</p>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-item" data-aos="fade-right">
+                    <h3>Professional Overview</h3>
+                    <p>At EY GDS, I have led impactful initiatives at the intersection of security, AI, and data privacy. I automated service tracking and reporting through Power BI, boosting visibility and operational efficiency across projects.</p>
+                    <div class="arrow-icon" onclick="openModal('professional-modal')" title="View More">→</div>
+                </div>
+                <div class="about-item" data-aos="fade-left">
+                    <h3>Work Experience</h3>
+                    <div class="experience-card">
+                        <h4>Security Analyst</h4>
+                        <p class="org">Ernst and Young global delivery services</p>
+                        <p class="duration">2 years</p>
+                    </div>
+                    <div class="arrow-icon" onclick="openModal('experience-modal')" title="View More">→</div>
+                </div>
+                <div class="about-item" data-aos="fade-right">
+                    <h3>Education</h3>
+                    <div class="education-card">
+                        <h4>Bachelor of Technology</h4>
+                        <p class="inst">Lovely professional University</p>
+                        <p class="year">2023</p>
+                    </div>
+                    <div class="arrow-icon" onclick="openModal('education-modal')" title="View More">→</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Overview Modal -->
+    <div id="professional-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('professional-modal')">&times;</span>
+            <h2>Professional Overview</h2>
+            <p>At EY GDS, I have led impactful initiatives at the intersection of security, AI, and data privacy. I automated service tracking and reporting through Power BI, boosting visibility and operational efficiency across projects. I designed and developed an AI agent for quality assessments, which improved accuracy while significantly reducing manual effort. Partnering directly with clients, I conducted privacy assessments to ensure GDPR compliance, guided stakeholders on data handling policies, and delivered tailored, high‑quality solutions. To maintain transparency and accountability, I also monitored and reported weekly aging reviews, strengthening project progress tracking and stakeholder confidence.</p>
+        </div>
+    </div>
+
+    <!-- Work Experience Modal -->
+    <div id="experience-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('experience-modal')">&times;</span>
+            <h2>Work Experience</h2>
+            <div class="experience-card">
+                <h4>Security Analyst</h4>
+                <p class="org">Ernst and Young global delivery services</p>
+                <p class="duration">2 years</p>
+                <ul class="experience-points">
+                    <li>Automated service tracking and reporting with Power BI, enhancing visibility and operational efficiency.</li>
+                    <li>Designed and developed an AI agent for quality assessments, improving accuracy and reducing manual effort hours.</li>
+                    <li>Collaborated with clients to conduct privacy assessments, ensuring GDPR compliance and guiding stakeholders on data handling policies.</li>
+                    <li>Delivered tailored, high‑quality solutions by strengthening privacy frameworks and aligning with compliance standards.</li>
+                    <li>Monitored and reported weekly aging reviews to maintain transparency and track project progress.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Education Modal -->
+    <div id="education-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('education-modal')">&times;</span>
+            <h2>Education</h2>
+            <div class="education-card">
+                <h4>Bachelor of Technology</h4>
+                <p class="inst">Lovely professional University</p>
+                <p class="year">2023</p>
+                <p>During my college years, I immersed myself in learning multiple programming languages including C, C++, Java, and Python. Among these, Python quickly became my passion and opened the door to exploring machine learning. By taking ML as a minor subject in my third year, I gained hands‑on experience through diverse projects that combined Python and machine learning concepts.</p>
+                <p>Beyond technical skills, I actively worked on improving my communication abilities and engaged in various curricular activities to build a well‑rounded profile. I also gained foundational exposure to Red Hat Linux coding, further strengthening my technical versatility.</p>
+                <p>My academic journey was complemented by industry‑focused training and internships, including experiences at Highradius (B2B Fintech Web Applications) and LTIMindtree (Data Engineering). These opportunities allowed me to apply classroom knowledge to real‑world scenarios and sharpen my problem‑solving skills.</p>
+                <p>After completing my bachelor's degree, I continued advancing my expertise in Python, AI, ML Ops, and automation, building a strong foundation for my career in security, data privacy, and intelligent systems.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Modals -->
+    <!-- Achiever Extraordinaire Modal -->
+    <div id="cert1-modal" class="cert-modal">
+        <div class="cert-modal-content">
+            <span class="close" onclick="closeCertModal('cert1-modal')">&times;</span>
+            <div class="cert-modal-body">
+                <div class="cert-image">
+                    <img src="images/certificates/Achiever Extraordinaire.jpg" alt="Achiever Extraordinaire">
+                </div>
+                <div class="cert-details">
+                    <h2>Achiever Extraordinaire</h2>
+                    <p class="cert-source">EY (Ernst & Young)</p>
+                    <p class="cert-description">Awarded in recognition of outstanding dedication, perseverance, and professional excellence. This certificate highlights consistent passion, hard work, and impactful contributions that drove success within the organization.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Research Certificate Modal -->
+    <div id="cert2-modal" class="cert-modal">
+        <div class="cert-modal-content">
+            <span class="close" onclick="closeCertModal('cert2-modal')">&times;</span>
+            <div class="cert-modal-body">
+                <div class="cert-image">
+                    <img src="images/certificates/Research.jpg" alt="Research Certificate">
+                </div>
+                <div class="cert-details">
+                    <h2>Research Certificate</h2>
+                    <p class="cert-source">Lovely Professional University (in collaboration with Southern Federal University, Russia & Mizan Tepi University, Ethiopia)</p>
+                    <p class="cert-description">Recognized for academic participation in the 7th International Joint Conference on Computing Sciences (ICCS‑2023). This certificate highlights engagement in global collaboration, exposure to cutting‑edge research, and contribution to discussions bridging computing sciences across international institutions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Spot Award Modal -->
+    <div id="cert3-modal" class="cert-modal">
+        <div class="cert-modal-content">
+            <span class="close" onclick="closeCertModal('cert3-modal')">&times;</span>
+            <div class="cert-modal-body">
+                <div class="cert-image">
+                    <img src="images/certificates/Spot award.jpg" alt="Spot Award">
+                </div>
+                <div class="cert-details">
+                    <h2>Spot Award</h2>
+                    <p class="cert-source">EY GDS (Ernst & Young Global Delivery Services)</p>
+                    <p class="cert-description">Awarded as a formal appreciation for consistent dedication, perseverance, and meaningful contributions to organizational success. This recognition highlights passion, hard work, and the ability to create exceptional experiences while driving impact within EY GDS.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Volunteer Certificate Modal -->
+    <div id="cert4-modal" class="cert-modal">
+        <div class="cert-modal-content">
+            <span class="close" onclick="closeCertModal('cert4-modal')">&times;</span>
+            <div class="cert-modal-body">
+                <div class="cert-image">
+                    <img src="images/certificates/Volunteer.jpg" alt="Volunteer Certificate">
+                </div>
+                <div class="cert-details">
+                    <h2>Volunteer Certificate</h2>
+                    <p class="cert-source">EY GDS Corporate Responsibility Team</p>
+                    <p class="cert-description">Awarded for active participation in the EY GDS Volunteering Festival FY26, recognizing commitment to supporting the community and environment. This certificate highlights dedication to corporate social responsibility and contribution toward building a better working world.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="zoom-in" onclick="searchSkill('Python')">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100" onclick="searchSkill('Artificial Intelligence')">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200" onclick="searchSkill('Machine Learning')">
+                    <i class="fas fa-robot"></i>
+                    <h3>ML</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="300" onclick="searchSkill('GDPR')">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>GDPR</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="400" onclick="searchSkill('Data Privacy')">
+                    <i class="fas fa-lock"></i>
+                    <h3>Data Privacy</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="500" onclick="searchSkill('Power BI')">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>Power BI</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="600" onclick="searchSkill('HTML')">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card upcoming-card" data-aos="fade-up">
+                    <button class="upcoming-btn">Upcoming</button>
+                </div>
+                <div class="project-card upcoming-card" data-aos="fade-up" data-aos-delay="200">
+                    <button class="upcoming-btn">Upcoming</button>
+                </div>
+                <div class="project-card upcoming-card" data-aos="fade-up" data-aos-delay="400">
+                    <button class="upcoming-btn">Upcoming</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-card" data-aos="fade-up" onclick="openCertModal('cert1')">
+                    <img src="images/certificates/Achiever Extraordinaire.jpg" alt="Achiever Extraordinaire">
+                    <h3>Achiever Extraordinaire</h3>
+                    <p>EY (Ernst & Young)</p>
+                </div>
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="100" onclick="openCertModal('cert2')">
+                    <img src="images/certificates/Research.jpg" alt="Research Certificate">
+                    <h3>Research Certificate</h3>
+                    <p>Lovely Professional University</p>
+                </div>
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="200" onclick="openCertModal('cert3')">
+                    <img src="images/certificates/Spot award.jpg" alt="Spot Award">
+                    <h3>Spot Award</h3>
+                    <p>EY GDS</p>
+                </div>
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="300" onclick="openCertModal('cert4')">
+                    <img src="images/certificates/Volunteer.jpg" alt="Volunteer Certificate">
+                    <h3>Volunteer Certificate</h3>
+                    <p>EY GDS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="awards-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Awards & Recognition</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3>Achiever Extraordinaire (2025)</h3>
+                        <p>Awarded the prestigious Achiever Extraordinaire certificate by EY, recognizing outstanding dedication, professional excellence, and consistent passion for driving success. This accolade highlights commitment to innovation, hard work, and organizational impact.</p>
+                        <span class="timeline-date">2025</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3>Spot Award (2024)</h3>
+                        <p>Honored with the Spot Award at EY GDS for exceptional performance and impactful contributions. This recognition reflects dedication, perseverance, and the ability to deliver meaningful results in high‑pressure environments.</p>
+                        <span class="timeline-date">2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Get In Touch</h3>
+                    <p><i class="fas fa-envelope"></i> riyakumari.rk219@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> 9031496140</p>
+                    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/riya-kumari-08242b192/" target="_blank">LinkedIn</a></p>
+                    <p><i class="fab fa-github"></i> <a href="https://github.com/Iam-RiyaKumari" target="_blank">GitHub</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Delhi</p>
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d223993.66732389035!2d76.92523076377297!3d28.69260636475883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d047309fff32f%3A0xfc5606ed1b5d46c3!2sDelhi!5e0!3m2!1sen!2sin!4v1774799423697!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Riya Kumari. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
